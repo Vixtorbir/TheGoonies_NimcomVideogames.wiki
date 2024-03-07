@@ -34,9 +34,9 @@ _Xavier Macias Github account and responsability_
 
 
 ### Index
-* [General Analysis](https://github.com/Vixtorbir/prueba/blob/master/General-Analysis.md)
-* [Design](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/Design)
-* [UI](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/UI)
-* [Audio](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/Audio)
-* [Art](https://github.com/nicobabot/OutZone_AlchemistStudio/wiki/Art)
+* [General Analysis](https://github.com/Vixtorbir/TheGoonies/wiki/General-Analysis)
+* [Design](https://github.com/Vixtorbir/TheGoonies/wiki/Design)
+* [UI](https://github.com/Vixtorbir/TheGoonies/wiki/UI)
+* [Audio](https://github.com/Vixtorbir/TheGoonies/wiki/Audio)
+* [Art](https://github.com/Vixtorbir/TheGoonies/wiki/Art)
 
