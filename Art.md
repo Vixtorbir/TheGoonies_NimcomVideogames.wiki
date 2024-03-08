@@ -44,39 +44,14 @@ Finally, is not concept art but is interesting to put it here, the instructions 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%203.jpg)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%202.png)
 
-## Cameos
-
-We also have found two funny cameos of the game in other works. Is not concept art, but we found it interesting to put it here.
-
-This one is a cameo in the [Neo Geo Battle Colisseum](https://es.wikipedia.org/wiki/Neo_Geo_Battle_Coliseum) game for [Atomiswave](https://es.wikipedia.org/wiki/Atomiswave) arcade and then ported to *PlayStation 2* developed by SNK.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/ngbc.png)
-
-And the other one is a cameo of the game in [SNK vs. Capcom: Card Fighters Clash](https://en.wikipedia.org/wiki/SNK_vs._Capcom:_Card_Fighters_Clash) game for [Neo Geo Pocket](https://es.wikipedia.org/wiki/Neo_Geo_Pocket), also developed by SNK but together with [Capcom](https://es.wikipedia.org/wiki/Capcom).
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Cameos/cfc2.png)
-
 ***
 
 # Sprites
 
-Our Spritesheets are separated by Stages, Common&Ship, Sequences and the UI(user interface).
 
-## Sequences
+## Player and Enemies
 
-We divided the sections Sequences in the sprites of the intro of NEO GEO, the Main Title Screen of the game, the Tutorial that is spammed at the beginning and the intro that is showed at the start of the gameplay.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_Neogeo) to see the Intro of NeoGeo sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Intro_LogoLastResort) to see the Main title screen sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Tutorial) to see the Tutorial sprites.
-  
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Sequences/Initial%20Cutscene) to see the Intro of the gameplay Sprites.
-
-## Common and Ship
-
-In the Common&ship we can find all the sprites from the ship and the HOU together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
+In the Player and Enemies we can find all the sprites from the ship and the HOU together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
 
 [Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
 
@@ -94,49 +69,19 @@ In the UI we can find all the Sprites that shape the interface of the game, the 
 
 The stages folder is divided into the stages and the backgrounds. The backgrounds are separated in different sprite sheets because we have different levels of parallax and some have little animations so it's not possible to do an entire tilemap, but we have done one simulation how will be each level.
 
-  **Stage 1**
+  **Red Stage**
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage1) to see Stage 1 Sprites.
+[Click here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) to see Red Stage Tilemap.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage1/BackGround) to see Stage 1 Backgrounds.
+  **Blue Stage**
 
-[Click here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) to see Stage 1 Tilemap.
+[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) to see Blue Stage Tilemap.
 
-  **Stage 2**
+  **Green Stage**
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage2) to see Stage 2 sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage2/BackGround) to see Stage 2 Background.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) to see Stage 2 Tilemap.
-
-  **Stage 3**
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage3) too see Stage 3 Sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage3/Background) to see Stage 3 Backgrounds.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) to see Stage 3 Tilemap.
-
-  **Stage 4**
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage4) too see Stage 4 Sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage4/Background) to see Stage 4 Backgrounds.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage4_tilemap.png) to see Stage 4 Tilemap.
-
-  **Stage 5**
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5) too see Stage 5 Sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Stage5/Background) to see Stage 5 Backgrounds.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) to see Stage 5 Tilemap.
+[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) to see Green Stage Tilemap.
 
 ***
-
-> Go [Up](#page-content) or Return [Home](https://github.com/RedPillStudios/Last-Resort-Project/wiki)
 
 # Level art
 
@@ -144,114 +89,9 @@ The art of the game, and so, of each level, it has to be related to the narrativ
 
 Before starting level by level, it must be said that, generally, the contrast between the background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
 
-## Stage 1
+## **Red Stage**
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(39).png)
+## **Blue Stage**
 
-The game starts in the middle of the action, just when the Earth's invaders are raiding a city, the player appears with its ship, showing everyone that there's still hope, over a highway full of cars (that ironically can be hit by the player) and destroying all enemies coming. A city in the background can be seen with no apparent damage.
+## **Green Stage**
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Captura%20de%20pantalla%20(42).png)
-
-Then the ship enters to a tunnel where it faces more difficult enemies, to see that is not going to be the easiest battle, that the worst is not here yet. But he won't see a destroyed background until he's not outside the tunnel, where the highway starts to have sinkholes, just before facing the first boss. Until now, everything in the background had a reddish and orange tone, two colors related to fire, to some form of present or imminent destruction.
-
-Then, when the ship leaves the tunnel, everything has a black and grey tone, is when, after surviving some enemies, the boss cames out from a crater (the summum of the destruction expression in this level) and is a half-destroyed terminator-like robot (with a form of metal skeleton), to embody the machines invasion. In the background, around the crater, destroyed buildings.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%201/Boss%201.png)
-
-You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) **LINK**
-
-## Stage 2
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-1.png)
-
-The player stands now in a rainy scenario with blue and grey tones, the expression of desolation and no hope. In the background, there's a city (we also assume that's the same city than in the 1st level) totally destroyed and it seems that flooded.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-2.png)
-
-The ship travels through some kind of ruins or headquarters and has to survive to a difficult long corridor to finally face a boss that is a saturated yellow enemy ship that throws fire with a weak point: a red bulb in its front that opens and closes. 
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%202/Sin%20t%C3%ADtulo-5.png)
-
-You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) **LINK**
-
-## Stage 3
-
-This level, at first sight, seems to have two or three different locations, but after analyzing it, it's easy to see that it's some kind of dock or an important operations center for the invading machines in the Earth.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20título-3.png)
-
-This first part, remembers to a cave with water in the bottom part and with some kind of metallic construction inside the water (but also in the cave's walls). We can observe blue and green tones, imitating a sea cave and hinting that the player's ship is in a wet place. It has to fight against a moldy warship and, when he wins, the deepest part of the background fades black to fade in again a bit later into a more metallic building that reminds to some industrial building. At this point, the player has entered somewhere that looks like a work zone (that's because we deduce that the scenario is a dock). Now the tones are yellowish, brownish and orange to put the user inside the environment.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_9.png)
-
-In the image, we can appreciate what is stated in the paragraph above. We can relate the elements of this place to a factory or an industrial building (what it seems a railroad, industrial machines...) and the color also helps. After this part, the deepest part of the background, again, fades black and the ship is flying over a train track, like if it's leaving the site.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Sin%20t%C3%ADtulo-4.png)
-
-But again, from black, it appears another background, with a reddish tone and it's still related to an industrial area, as we can see more buildings related to factories. We're close to the end of the level now, the boss appears. First, appears two giant robotic legs with a giant eye that blinks as a knee, his weak point. We can guess that is a giant enemy robot.
-
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/gh-pages/Wiki%20Files/Screenshots/Lvl%203/Lvl%203_4.png)
-
-This guess it's confirmed when this leg is destroyed because a robotic giant body appears with another eye that blinks as a head. After killing this machine, the level is cleared.
-
-You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) **LINK**
-
-## Stage 4
-
-In this level, it seems that the player's ship has gone deeper into the Earth, to an important headquarter of the invaders. Let's go step by step. The background of the first part of the level is like a huge trench of lava, and in the foreground, we see something similar to a headquarter wall with its cables and typicall yellow marks. Obviously reddish and orange tones are appreciated behind this grey-white walls.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_2.png)
-
-After surviving this stifling phase, the player goes to what looks like the inside of the base we're talking about. A huge amount of cables, circuits and metallic facade is forming the wall with a greenish and brownish tone.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Sin%20t%C3%ADtulo-5.png)
-
-Then the boss makes his appearance inside of a strange room filled with some sort of placenta or brownish substance to make more realistic that we face an alien boss that needs some material to live unintelligible for the humans.
-
-About this boss, is a strip that occupies the top of the room and is a mix between alien and machine with green parts and with two eyes (weak points) in the center of each side. It locks you against the wall and sometimes it closes in on itself like a ball to protect his eyes.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%204/Lvl%204_4.png)
-
-You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage4_tilemap.png) **LINK**
-
-## Stage 5
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_5.png)
-
-And finally, we arrive to the last level. We appear in the space, ready to definitely finish with the human's enemies in its own house. As we're in space, obviously the background is all black with bluish and greenish stars.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-6.png)
-
-This level has to centers of action. The first one is that we have to face a huge enemy ship (we can see a little part in the image, we deduce that's where the cargo enters). It seems a huge machine ready to anihilate but with a little ship, the player will destroy the enemies that wrap it, some of its parts (or all of them) and/or scape from him.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-7.png)
-
-The next image is a reconstruction of the whole ship with the destructible parts destroyed made by us:
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl_5_Ship.png)
-
-This one is an image of the ship with the entire ship with no destroyed parts, made by [Hardcore Gaming 101: Last Resort](https://hg101.kontek.net/lastresort/lastresort.htm) page:
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/bosses.png)
-
-As it can be seen, is a grey big ship and, as a cow, has brown spots all over its outside and small windows from which a yellow light comes out. The weapons of the ship are part of the own ship, with the same style. Then the player goes inside the ship to a room full of enemy machines on the walls and some enemy aliens that fire against the player. Inside the ship, everything is electronic-like (full of wires, lights, industrial objects...).
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_6.png)
-
-After this part, the player gets out of the ship and goes to the propulsors area. Not a lot to explain, all the style of the ship follows the same futuristic line with a mix of alien-human.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Sin%20t%C3%ADtulo-8.png)
-
-Finally, in order to arrive to the boss, the player's ship goes through a corridor with some enemies that impede the passage (as they occupy all the corridor from bottom to top). They have a green eye in the middle and they are formed by big grey brownish wires and, ironically, two of those wires are thin and blue and red (might be a reference to human arteries and veins or just two simple cables).
-
-They have three canons that shoot an orange-reddish big fireball.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_7.png)
-
-Then, we face the final boss, the supreme leader of those who are attacking humanity. It can be said that is zoomorphous as it's a big robotic head with some kind of animal form; we can see a nose-cone, big teeth and, inside the jaw, there are the gums with more teeth (those are more similar to an animal teeth), and everything with a machine appearance.
-
-If there was any doubt, it seems more like a predator than a prey and is surrounded by futuristic yellow and grey walls (also filled with wires) with turrets, with reddish, bluish and orange tones, protecting the boss.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Lvl%205/Lvl%205_8.png)
-
-You can see the level tilemap [here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage5_Tilemap.png) **LINK**
