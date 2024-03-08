@@ -12,9 +12,7 @@ The next images are two covers for the Neo-Geo CD console. One of them is japane
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%202.png)
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/caratula%201.png)
-
-*Neo Geo AES cover and an International Flyer respectively*
+*Neo Geo AES cover *
 
 ## Game Manual
 
