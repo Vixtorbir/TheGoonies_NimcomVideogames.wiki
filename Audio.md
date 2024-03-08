@@ -13,10 +13,5 @@ Click [here](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sou
 
 Here are all the links to specific sounds. 
 
- 
-Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire SFX folder.
-
-## Special Sounds
-
--  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
+- [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
 - Continue
