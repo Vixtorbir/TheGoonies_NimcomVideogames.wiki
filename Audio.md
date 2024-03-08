@@ -1,58 +1,36 @@
-In the following link you can find the folder with all the sound effects and music, sound effects in wav format and music in ogg.
+# Game music
 
-[The Goonies: Music and sound effect](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sounds)
+Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Game%20Music) to check the entire music folder.
 
-Listed below are the names of the files in the folder linked above with the name of the song or the name of the sound:
+|Level| Music                   |Image of when it starts  | 
+|:----| :---------------------- |:-----:|
+|Intro Neo-Geo|[Intro Neo-Geo](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Intro%20Neo%20Geo.ogg) |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Neo_Geo_intro.png)       |
+| Title |  [Last Resort](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg) | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Last_Resort_Intro.png) |
+|Stage clear|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Stage%20clear.ogg)  |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Clear_Stage.png)     | 
+| Level 1    | [Jack To The Metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage1.png) |
+| Level 1 - Boss    | [Vice](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage1.png)  |
+| Level 2 |[The Ruins Of Metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-%20The%20Ruins%20of%20Metro%20%5BSTAGE%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage2.png) |
+|Level 2 - Boss|[Tyrannical](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/2nd%20Stage/Last%20Resort%20-Tyrannical%20%5BBOSS%202%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage2.png) |
+|Level 3 |[Sonar](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Sonar%20%5BSTAGE%203%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage3.png) |
+|Level 3 - Boss|[Cold Machine](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/3rd%20Stage/Last%20Resort%20-%20Cold%20Machine%20%5BBOSS%203%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage3.png) |
+|Level 4|[The Melting Point](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20The%20Melting%20Point%20%5BSTAGE%204%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage4.png) |
+|Level 4 - Boss|[Dusky](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/4thStage/Last%20Resort%20-%20Dusky%20%5BBOSS%204%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage4.png) |
+|Level 5 |[Don't Touch Me Baby](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Dont%20Touch%20Me%20Baby%20%5BSTAGE%205-1%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5.png) |
+|Level 5 (Part2)|[Fear](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Fear%20%5BSTAGE%205-2%5D%20(NEO%20GEO%20AES).ogg)                         | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage5_pt2.png) |
+|Level 5 - Boss|[Legend Of The King](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/5thStage/Last%20Resort%20-%20Legend%20of%20King%20%5BBOSS%205%5D%20(NEO%20GEO%20AES).ogg)| ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Boss_Stage5.png) |
+|Continue|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Continue.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Continue.png)|
+|Ending|[The Sunset Sky Part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/GameOver.png)|
+|High Score|[ Flower Dancing ](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/HighScore.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/HighScore.png)|
 
-Music:
-* outzone_002: Chapter Ⅰ Directive ～ to the earth
-* outzone_003: Chapter Ⅰ Directive ～ to the earth ( Version 1.1 )
-* outzone_004: Chapter Ⅴ Mystery of Owagira
-* outzone_005: Chapter Ⅵ A little more, Wham
-* outzone_006: Dai 1 Shou Shirei - Chikyu-e (Ver.1.2) (Level 1)
-* outzone_007: Chapter Ⅳ Soldier like flying
-* outzone_008: Chapter Ⅱ Gift of the bullet to guys
-* outzone_009: Chapter Ⅲ Working people of O･Z
-* outzone_010: Chapter Ⅶ The last laugh
-* outzone_011: Game Over
-* outzone_012: Eternal life ( Name Entry )
-* outzone_013: To tomorrow ( Continue )
-* outzone_014: Bouquet of victory ( Ending )
+#  SFX - List of effects
 
-Sound effects:
-* outzone_001 : Coin sound effect.
-* outzone_015: Boss seven die.
-* outzone_016:
-* outzone_017: Menu Options.
-* outzone_018: Low energy.
-* outzone_019: Dead effect sound.
-* outzone_020: Title sound effect.
-* outzone_021: Bomb sound effect (1UP).
-* outzone_022: ""Bonus points.
-* outzone_023: Power Up // Change gun.
-* outzone_024: More energy.
-* outzone_025:
-* outzone_026: ""Super Ball.
-* outzone_027:
-* outzone_028: ""1st boss dead sound effect.
-* outzone_029: 2nd//4th//6th boss dead sound effect.
-* outzone_030:
-* outzone_031: 3rd boss dead sound effect.
-* outzone_032: Title sound effect 2.
-* outzone_033: ""Little alien death.
-* outzone_034: ""boss 5 shot.
-* outzone_035: Sound effect of the blue laser of the 3rd boss.
-* outzone_036: Ground Cut of 3rd boss.
-* outzone_037: ""Smallest lava appears sound effect. // ""5 boss dead sound effect.
-* outzone_038: ""Biggest lava appears sound effect.
-* outzone_039:
-* outzone_040:
-* outzone_041: Gun three shoots sound effect. // 4rth boss missiles.
-* outzone_042
-* outzone_043: Boss six when blue arms are extended.
-* outzone_044: ""Boss 7,  laser sword.
-* outzone_045: ""Boss 7, when player hits him.
-* outzone_046:
-* outzone_047: Out Zone arrange Version.
-* outzone_048:                         
-* outzone_049
+Here are all the links to specific sounds. As they are .WAV format sounds, they can only be heard if they are downloaded. Also, there's a final link to the folder with all the game SFX organized.
+
+## General Sounds Folder
+ 
+Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/SFX%26AUDIOS/SFX) to check the entire SFX folder.
+
+## Special Sounds
+
+-  [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
+- Continue
