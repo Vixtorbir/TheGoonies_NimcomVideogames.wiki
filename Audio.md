@@ -5,9 +5,10 @@ Click [here](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sou
 |Level| Music                   |Image of when it starts  | 
 |:----| :---------------------- |:-----:|
 | Start Menu|  [The Goonies](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Start%20Menu.ogg) | ![](https://images.generation-msx.nl/software_title/f1e76578.png) |
-|Stage clear|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Stage%20clear.ogg)  |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Clear_Stage.png)     | 
-| Level 1    | [Jack To The Metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage1.png) |
-|Ending|[The Sunset Sky Part II](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Ending.ogg)|![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/GameOver.png)|
+| Level 1    | [Goonies 'R' Good](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/02%20The%20Goonies%20'R'%20Good%20Enough.ogg)                        | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage1.png) |
+| Stages    | [Underground Cave](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Underground%20Cave.ogg)                        | ![](https://www.vgmpf.com/Wiki/images/b/b6/Goonies_-_MSX_-_Scene_2-1.png) |
+| Stage Clear    | [Stage Clear](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Underground%20Cave.ogg)                        | ![](https://www.vgmpf.com/Wiki/images/b/b6/Goonies_-_MSX_-_Scene_2-1.png) |
+|Game Over|[Game Over](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/GameOver.ogg)|![](https://drive.google.com/file/d/1_hjNxhO4peqrlCMO9g2IOmTw4c_SdKDP/view?usp=sharing)|
 
 #  SFX - List of effects
 
