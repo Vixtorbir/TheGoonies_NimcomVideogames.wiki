@@ -14,7 +14,7 @@ Click [here](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sou
 
 Here are all the links to specific sounds. 
 
-- [Born Enemies](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
+- [Born Enemies](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/born_enemies.wav)
 - [Die](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Die.wav)
 - [Enemy Hurt](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/hurt_enemy_man.wav)
 - [Jump](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Jump.wav)
