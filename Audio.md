@@ -2,7 +2,7 @@ In the following link you can find the folder with all the sound effects and mus
 
 [The Goonies: Music and sound effect](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sounds)
 
-Listed below are the names of the files in the folder linked above with the name of the song or the name of the sound, the ones with "", means that we are not 100% sure that it is the correct sound:
+Listed below are the names of the files in the folder linked above with the name of the song or the name of the sound:
 
 Music:
 * outzone_002: Chapter Ⅰ Directive ～ to the earth
