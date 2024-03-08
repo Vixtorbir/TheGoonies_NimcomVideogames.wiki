@@ -14,5 +14,14 @@ Click [here](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sou
 
 Here are all the links to specific sounds. 
 
-- [Refill coin sound](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
-- Continue
+- [Born Enemies](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/SFX%26AUDIOS/SFX/General/001.%20Coin%20inserted.wav)
+- [Die](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Die.wav)
+- [Enemy Hurt](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/hurt_enemy_man.wav)
+- [Jump](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Jump.wav)
+- [Key](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/key.wav)
+- [Kill](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/kill.wav)
+- [Portal](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Portal.wav)
+- [Potion](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/potion.wav)
+- [Punch](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Punch.wav)
+- [Put Key](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/PutKey.wav)
+- [Rescue](https://github.com/Vixtorbir/TheGoonies/blob/master/The_Goonies_sounds/Rescue.wav)
