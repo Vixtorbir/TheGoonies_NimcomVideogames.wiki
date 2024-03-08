@@ -14,11 +14,6 @@ The next images are two covers for the Neo-Geo CD console. One of them is japane
 
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/caratula%201.png)
 
-We also have found the cover of Last Resort for the Neo Geo AES and an international arcade flyer of the game.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Covers/aes.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Covers/international%20flyer.jpg)
-
 *Neo Geo AES cover and an International Flyer respectively*
 
 ## Game Manual
@@ -37,17 +32,9 @@ Then, in the next pages, we can see another drawing of the space in black and wh
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%203.png)
 ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Serp.jpg)
 
-Finally, is not concept art but is interesting to put it here, the instructions of the game are accompanied by some drawings or image:
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%201.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%202.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Instr%203.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%202.png)
-
 ***
 
 # Sprites
-
 
 ## Player and Enemies
 
