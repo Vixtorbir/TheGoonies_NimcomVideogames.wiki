@@ -1,10 +1,9 @@
 # Game music
 
-Click [here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Game%20Music) to check the entire music folder.
+Click [here](https://github.com/Vixtorbir/TheGoonies/tree/master/The_Goonies_sounds) to check the entire music folder.
 
 |Level| Music                   |Image of when it starts  | 
 |:----| :---------------------- |:-----:|
-|Intro Neo-Geo|[Intro Neo-Geo](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Intro%20Neo%20Geo.ogg) |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Neo_Geo_intro.png)       |
 | Title |  [Last Resort](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Title.ogg) | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Last_Resort_Intro.png) |
 |Stage clear|[Unknown](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/Stage%20clear.ogg)  |![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Clear_Stage.png)     | 
 | Level 1    | [Jack To The Metro](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Game%20Music/1rst%20STage/Last%20Resort%20-%20Vice%20%5BBOSS%201%5D%20(NEO%20GEO%20AES).ogg)                        | ![](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Screenshots/ScreenshotMusic/Stage1.png) |
