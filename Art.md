@@ -1,5 +1,6 @@
-#Art Style
-!We weren’t able to find any concept art of the game itself. However, we can clearly see that the game mood is based on the sci-fi movies of the 80’s and 90’s, being the main character a strong cyborg, and the plot about a hero destroying alien bases.
+## Art Style
+
+We weren’t able to find any concept art of the game itself. However, we can clearly see that the game mood is based on the sci-fi movies of the 80’s and 90’s, being the main character a strong cyborg, and the plot about a hero destroying alien bases.
 
 In general, the levels follow a similar art style, as they have various “metallic looking” parts and cyborg enemies. However, depending on which level we are at, the main colors will be different, as each level has to have a different mood.
 
