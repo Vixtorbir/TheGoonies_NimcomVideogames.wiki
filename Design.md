@@ -48,6 +48,7 @@ There are prisons and blinking keys all over the stage, and if you get the key a
 ![](https://cdn.mobygames.com/screenshots/16575954-the-goonies-msx-bigger-skulls-releasing-smaller-skulls-thats-wei.png)
 
 # Controls
-There's an eight way joystick which you use to move the character and the direction he shoots, there are two buttons, one for shooting (the red one) and one for using the special attack (the blue one).
+We use the arrow keys to move and jump, and the space to punch enemies, the keys are automatically used
 
-![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Controls.png)
+![](https://github.com/Vixtorbir/TheGoonies/blob/master/ScreenShoots/Original_Controls.png)
+_ScreenShoot of the original manual of how to play by Konami_
