@@ -14,29 +14,29 @@ Mikey's primary objective is to collect keys scattered throughout the levels to 
 ## Items/Objects
 
 **Key:** Opens prisons in which the Goonies are kept. You can only have 1 at a time
-*Vit drink:* restores some vitality
-Coin: 500 points
+**Vit drink:** restores some vitality
+**Coin:** 500 points
 Most items only last a couple of uses
 
-Yellow helmet: no damage from stalactites
-Blue helmet: no damage from bats
-Gray raincoat: no damage from water droplets
-Green raincoat: no damage from fire
-yellow raincoat: no damage from steam
-blue raincoat: no damage from waterfall
-White shield: no damage from music notes
-Purple shield: no damage from thrown bones
-Yellow shield: no damage from bullets from the Fratelli
-Treasure bags (4): increases score, vit and exp
-Grey spellbook: defeat skeleton by walking into it
-Light blue spellbook: defeat bat by walking into it
-Purple spellbook (permanent): no more bullets or music note attacks from Fratelli
-Red spellbook: defeat a ghost with one punch
-Yellow spellbook: prevent damage from skeleton
-Blue spellbook: prevent damage from skulls
-Green spellbook: defeat skull by walking into it
-Hyper shoes (permanent): walk faster. At first at the speed of the Light Blue Fratelli afterwards as fast as the yellow one
-Time stopper: movement of non-player character is halted for a time
+**Yellow helmet:** no damage from stalactites
+**Blue helmet:** no damage from bats
+**Gray raincoat:** no damage from water droplets
+**Green raincoat:** no damage from fire
+**Yellow raincoat:** no damage from steam
+**Blue raincoat:** no damage from waterfall
+**White shield:** no damage from music notes
+**Purple shield:** no damage from thrown bones
+**Yellow shield:** no damage from bullets from the Fratelli
+**Treasure bags (4):** increases score, vit and exp
+**Grey spellbook:** defeat skeleton by walking into it
+**Light blue spellbook:** defeat bat by walking into it
+**Purple spellbook (permanent):** no more bullets or music note attacks from Fratelli
+**Red spellbook:** defeat a ghost with one punch
+**Yellow spellbook:** prevent damage from skeleton
+**Blue spellbook:** prevent damage from skulls
+**Green spellbook:** defeat skull by walking into it
+**Hyper shoes (permanent):** walk faster. At first at the speed of the Light Blue Fratelli afterwards as fast as the yellow one
+**Time stopper:** movement of non-player character is halted for a time
 
 ## Enemies
 ### Level 1
