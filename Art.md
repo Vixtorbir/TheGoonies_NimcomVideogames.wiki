@@ -70,13 +70,8 @@ The stages folder is divided into the stages and the backgrounds. The background
 
 # Level art
 
-The art of the game, and so, of each level, it has to be related to the narrative structure of the game in order to successfully express what the game is saying, so we will see how both have a logical connection and how the art is made in order to achieve a good implementation to represent the story that follows the same line during all the game.
+Each level is designed to resemble different areas of the Fratelli hideout and other locations featured in the film. Uses different colors such as red, green, and blue to differentiate the parts of the Fratelli hideout.
 
-Before starting level by level, it must be said that, generally, the contrast between the background and the foreground sprites it's well achieved either by the difference in luminosity or saturation and by the difference in colors.
+The art style utilizes simple but vibrant colors and detailed pixel sprites to create environments that are both visually appealing and functional for gameplay. Players navigate through maze-like corridors, underground caves, and various rooms filled with obstacles and traps.
 
-## **Red Stage**
-
-## **Blue Stage**
-
-## **Green Stage**
 
