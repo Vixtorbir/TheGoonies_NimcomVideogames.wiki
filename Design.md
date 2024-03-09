@@ -13,7 +13,7 @@ Mikey's primary objective is to collect keys scattered throughout the levels to 
 
 ## Items/Objects
 
-#Key:# Opens prisons in which the Goonies are kept. You can only have 1 at a time
+**Key:** Opens prisons in which the Goonies are kept. You can only have 1 at a time
 *Vit drink:* restores some vitality
 Coin: 500 points
 Most items only last a couple of uses
