@@ -48,7 +48,7 @@ There are prisons and blinking keys all over the stage, and if you get the key a
 ![](https://cdn.mobygames.com/screenshots/16575954-the-goonies-msx-bigger-skulls-releasing-smaller-skulls-thats-wei.png)
 
 # Controls
-We use the arrow keys to move and jump, and the space to punch enemies, the keys are automatically used
+We use the arrow keys to move and jump, and the space to punch enemies, the keys and objects are automatically used
 
 ![](https://github.com/Vixtorbir/TheGoonies/blob/master/ScreenShoots/Original_Controls.png)
 
