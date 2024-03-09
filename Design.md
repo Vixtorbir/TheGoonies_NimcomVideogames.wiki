@@ -51,4 +51,5 @@ There are prisons and blinking keys all over the stage, and if you get the key a
 We use the arrow keys to move and jump, and the space to punch enemies, the keys are automatically used
 
 ![](https://github.com/Vixtorbir/TheGoonies/blob/master/ScreenShoots/Original_Controls.png)
+
 _ScreenShoot of the original manual of how to play by Konami_
