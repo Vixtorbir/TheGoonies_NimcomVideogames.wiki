@@ -1,31 +1,43 @@
 # Narrative structure
-The plot of the game is: "Taking place in the year 2097, mankind is invaded by an alien force from the planet Owagira, and it is up to cyborg soldiers controlled by the player to destroy the invasion force." So Outzone is a game that follows an alien invasion and how a hero, our character, tries to save the world. During the game we observe a plot evolution, the first levels are the entrance of the alien base and the last ones are the deepest parts of the base were all the alien bosses are. The events are connected to each other in the way that when you go to another zone you observe how it becomes harder and the enemies seem dangerous and stronger. A sequel of Outzone, Fixeight, was developed in 1992. 
+It is based on the popular 1985 movie of the same name, directed by Richard Donner and produced by Steven Spielberg.
+
+In this game, players control the character of Mikey, the leader of the Goonies, as he navigates through various stages to rescue his friends from the Fratelli family. The gameplay involves exploring maze-like levels, solving puzzles, and avoiding traps and enemies.
+
+Mikey's primary objective is to collect keys scattered throughout the levels to unlock doors and progress further into the Fratelli hideout. Along the way, he must avoid hazards such as pitfalls, rolling boulders, and enemies like bats and rats.
+
 # Analysis of each level
 -All the items and enemies that have been studied are from level 1 to level 3
 
 -All the names have been created by us, because the real ones weren't found
 
--All the hit points have been calculated with the laser gun without any power up
+
 ## Items/Objects
-### Level 1
-|Image|Name|Hit Points|Points|Description|Other stages where it is found|
-|:---:|:---:|:---:|:---:|---|:---:|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/ChangeWeapon.gif)|Change Weapon|-|100|It allows you to change weapon between laser gun and triple gun|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/PowerUp.gif)|Weapon Power Up|-|100|It empowers your weapons in general, that means that if you change between weapons, the new one will still be upgraded. There are two upgrade levels, meaning that weapons have a standard level and 2 more acquired by grabbing this power up.|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Energy.gif)|Energy Power Up|-|-|It refills your energy bar completely|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Bomb.gif)|Bomb|-|100/5000|It gives you an extra bomb, if you have the maximum amount (10) instead of giving a bomb gives 5000 points|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/OneUp.png)|One Extra Life|-|100|If you grab it you gain one extra life|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Crate.gif)|Crate|2|210|If you break it, it spawns a random power up (generally change weapon or weapon power up)|2,3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/EnergyCrate.gif)|Energy Crate|1|-|If you break it, it spawns an energy power up|2,3|
-### Level 2
-|Image|Name|Hit Points|Points|Description|Other stages where it is found|
-|:---:|:---:|:---:|:---:|---|:---:|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Bush.png)|Bush|3|200|It's a simple bush, just an obstacle in your way|-|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/SuperBurner.png)|Super Burner|-|100|When you grab it you can use the special weapon called super burner|3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/SuperBall.png)|Super Ball|-|100|When you grab it you can use the special weapon called super ball|3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Shield.png)|Shield|-|100|When you grab it you receive a shield|3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/SpeedBust.png)|Speed Bust|-|100|When you grab it you become faster|3|
-|![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/EnergyExtend.png)|Energy Extend|-|100|When you grab it your maximum energy increases|3|
+
+*Key:* Opens prisons in which the Goonies are kept. You can only have 1 at a time
+*Vit drink:* restores some vitality
+Coin: 500 points
+Most items only last a couple of uses
+
+Yellow helmet: no damage from stalactites
+Blue helmet: no damage from bats
+Gray raincoat: no damage from water droplets
+Green raincoat: no damage from fire
+yellow raincoat: no damage from steam
+blue raincoat: no damage from waterfall
+White shield: no damage from music notes
+Purple shield: no damage from thrown bones
+Yellow shield: no damage from bullets from the Fratelli
+Treasure bags (4): increases score, vit and exp
+Grey spellbook: defeat skeleton by walking into it
+Light blue spellbook: defeat bat by walking into it
+Purple spellbook (permanent): no more bullets or music note attacks from Fratelli
+Red spellbook: defeat a ghost with one punch
+Yellow spellbook: prevent damage from skeleton
+Blue spellbook: prevent damage from skulls
+Green spellbook: defeat skull by walking into it
+Hyper shoes (permanent): walk faster. At first at the speed of the Light Blue Fratelli afterwards as fast as the yellow one
+Time stopper: movement of non-player character is halted for a time
+
 ## Enemies
 ### Level 1
 |Image|Name|Hit Points|Points|Description|Other stages where it is found|
