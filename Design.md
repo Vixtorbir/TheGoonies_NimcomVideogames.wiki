@@ -41,46 +41,13 @@ Most items only last a couple of uses
 
 # Gameplay
 
-The player plays the game basically shooting without stop and dodging every enemy shoot. In the game there are power ups that help the player to kill enemies and continue advancing in the game, there are objects too, like doors, bushes, platforms, etc... There are also bosses, one at the end of every level. While is not necessary to kill the standard enemies to advance, it is obligatory to kill the boss of the level to go to the next one. In the game you have two possible guns to use, every one useful in different situations or depending in the way that the player likes to play, there are also special guns that have special effects. The objective of the game is to aim the highest score and complete all the stages. It is a game without ending, because when you end it, it restarts another time from level one. The difficulty of the game is progressive, increasing in every level. In the game there's an Easter egg.
+TThe game consists of 5 levels with some stages each level, Vitality (hereinafter referred to as VIT) decreases when you come into contact with enemies, enemy projectiles ( bullets , musical notes , bones ), falling stalactites , waterfalls , and other traps. If your VIT reaches 0 or you are crushed by a hanging rock or wall that appears when you pass through, the game will immediately be over. When you defeat an enemy, your experience points (EXP) will increase, and when the gauge is full, your VIT will recover a little.
 
-Easter Egg:
+There are prisons and blinking keys all over the stage, and if you get the key and open the prison, you can rescue your friends. There are seven friends hidden in each stage, and when you rescue them all, a door carved with a skull mark ![](https://github.com/Vixtorbir/TheGoonies/blob/master/ScreenShoots/puerta_colores.png)that normally does not open will open, and if you pass through the door, you will clear the stage.
 
-In a zone of the level one if you shoot without stopping, it will start to appear PiPi
+![](https://cdn.mobygames.com/screenshots/16575954-the-goonies-msx-bigger-skulls-releasing-smaller-skulls-thats-wei.png)
 
-![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Pipiru1.png)
-
-If you continue shooting without stopping Pipiru, the company mascot of Toaplan, will appear on the map and start to bounce around.
-
-![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Pipiru2.png)
-
-![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Pipiru3.png)
-
-If you kill Pipiru nothing will happen, but if you arrive to the end of the level with Pipiru alive it will give you 30000 points. Achieving this Easter Egg is very difficult because Pipiru blocks your shoots and bounce around all the map so he may die although you didn't wanted to kill him.
-
-There are also other Easter Eggs, like having a plane squad following you and supporting you shooting to the enemies, you can also have a ship flying around you that shoots triple shoots to the enemies and there are also some secret locations where are some hidden 5000 point bonuses. Almost all these Easter Eggs are not available in the emulators.
-
-Some curious mechanics, tricks and data:
-
--When you use your special attack (the bomb), all that is in the screen is removed (meaning shots, and enemies, bosses may not disappear).
-
--Shooting while turning around makes the bullets faster than shooting in line.
-
--It is faster to shoot spamming the button than to maintain the button.
-
--If you are in the right of the screen enemies may appear in the left.
-
--With the triple gun you can only shoot in one direction(top), while with laser gun you can shoot in 8 directions.
-
--The laser gun has more damage than the triple gun.
-
--When you stop scrolling, after a while, a message will appear telling you "Go Ahead!"
-
--If you stop scrolling enemies will stop appearing.
 # Controls
 There's an eight way joystick which you use to move the character and the direction he shoots, there are two buttons, one for shooting (the red one) and one for using the special attack (the blue one).
 
 ![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/Design/MOBS/Controls.png)
-
-The game is for two players so as it can be seen in the image down below, there are joystick and buttons for two people.
-
-![](https://raw.githubusercontent.com/nicobabot/OutZone_AlchemistStudio/master/Wiki%20material/General%20Analysis/1187648210.jpg)
