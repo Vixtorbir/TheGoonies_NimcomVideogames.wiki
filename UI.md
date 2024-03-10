@@ -23,19 +23,17 @@ As soon as you press start, the game begin in the first stage of the first level
 
 If the player is not able to continue from the previous screen, a "GAME OVER" will appear before being redirected to the main menu.
 
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(53).png)
-
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(54).png)
+![](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/ScreenShoots/Game%20Over.png)
 
 Then, the player is moved back to the main menu.
 
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort-Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(31).png)
+![](https://i.ytimg.com/vi/yhFCiZIcjgE/hqdefault.jpg)
 
 ## Level/Game Completed
 
 If the player clear the stage it appears a little animation where the enemies kidnap your friends again
 
-![](https://raw.githubusercontent.com/RedPillStudios/Last-Resort Project/6efb959fd3f1f2e9ea709ffd9ddf73fda58b8f83/Screenshots/Captura%20de%20pantalla%20(46).png)
+![](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/ScreenShoots/Stage%20Clear.png)
 
 After completing the entire game it appears the same animation than the stage clear but this time you hit the kidnaper
 
