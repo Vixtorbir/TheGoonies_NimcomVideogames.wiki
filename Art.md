@@ -24,21 +24,23 @@ We find the original [game manual](https://archive.org/details/GooniesThe1986EUR
 
 Here we can find all the sprites of the player and enemies, we can find this kind of enemies in almost any stage.
 
-[Click Here]() to see the player and enemies sprites.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Player%20and%20Enemies) to see the player and enemies sprites.
 
 ## Objects
 
 Here we can find all the sprites of objects, we can find this kind of enemies in almost any stage.
 
-[Click Here]() to see the objects sprites.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Objects) to see the objects sprites.
 
 ## UI
 
 In the UI we can find all the Sprites that shape the interface of the game, score, high score, vitality meter, experience meter, stage and level, items you have and the number of friends you saved so far 
 
-[Click Here]() to see the UI Sprites and the letters.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/UI) to see the UI Sprites and the letters.
 
 ## Stages
+
+[Click here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Stages) to see all the stages sprites.
 
   **Red Stage**
 
