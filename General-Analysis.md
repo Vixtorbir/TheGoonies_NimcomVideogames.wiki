@@ -35,6 +35,6 @@ This game has several variants, with the latest being a remake made for its 20th
 ## The Goonies links to information/images
 [The Goonies Wiki](https://goonies.fandom.com/wiki/The_Goonies_(MSX))
 
-
+[The Goonies Japanese Wiki](https://ja.wikipedia.org/wiki/グーニーズ_%28ゲーム%29#.E3.82.A2.E3.82.A4.E3.83.86.E3.83.A0.E4.B8.80.E8.A6.A7)
 
 
