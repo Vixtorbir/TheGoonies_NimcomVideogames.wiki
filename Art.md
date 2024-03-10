@@ -1,14 +1,10 @@
 # Mood analysis and Concept Art
  
-Last Resort is a pixel art game. His art reproduces a far away future where technology has advanced significantly, this can be seen in all the enemies robots, humans, turrets and spaceships, that have a futuristic appearance, most of them a metallic facade. The machines shoot laser beams, rockets, and some other creative projectiles.
-
-It can be guessed that it might be inspired, apart from other games, in a social trend for science fiction that was at the time (movies such as Star Wars, series, books...) of the 80s and 90s, and it's reflected in the artistic appearence.
-
-
+The mood analysis centered on encapsulating the adventurous and suspenseful ambiance of the film, intricately shaping gameplay elements and the design of various levels. Simultaneously, the concept art phase involved creating visual representations of characters and environments inspired by the movie. From iconic character designs to detailed depictions of the Fratelli hideout and underground caves, concept art served as a comprehensive visual blueprint.
 
 ## Covers
 
-The next images are two covers for the Neo-Geo CD console. One of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see how should be in the reality a ship as the one in the game.
+The next image is the covers for the MSX console. As we can see the orginal cover was in japanese, and they use a photo of the movie "The Goonies" to emphasize that the game is based on the movie.
 
 ![](https://images.generation-msx.nl/cover/cbf7b927.jpg)
 
@@ -16,19 +12,8 @@ The next images are two covers for the Neo-Geo CD console. One of them is japane
 
 ## Game Manual
 
-We could find a Last Resort manual version with one problem: is in Japanese, so we couldn't understand anything (beyond the rare translations of various translators). But one interesting thing that we have seen here is that there are some drawings that could be perfectly part of the Conceptual Art of the game development process. Let's see them:
-
-Starting by the front page, we can see an image like the cover of the game, and in the next page, a space drawing with some asteroids.
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Portada.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/2a%20portada.jpg)
-
-Then, in the next pages, we can see another drawing of the space in black and white with the story explained. Also, we will see in other pages drawings of the enemies with names and some concept art:
-
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%201.png)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Claw.jpg)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Pag%203.png)
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Arte%20Conceptual/Manual/Serp.jpg)
+We find the original [game manual](https://archive.org/details/GooniesThe1986EURC734/page/n1/mode/2up) of the game and it was translated to some languages such as: English, French, Deutsch, Spanish and Italian.
+![](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/ScreenShoots/Game%20Manual.png)
 
 ***
 
@@ -36,23 +21,17 @@ Then, in the next pages, we can see another drawing of the space in black and wh
 
 ## Player and Enemies
 
-In the Player and Enemies we can find all the sprites from the ship and the HOU together in a 512x512, the enemies that appear in almost all stages, the explosion that appears everywhere and the powerUps.
+Here we can find all the sprites of the player and enemies, we can find this kind of enemies in almost any stage.
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/Common%26Ship) to see the Common&Ship sprites.
+[Click Here]() to see the player and enemies sprites.
 
 ## UI
 
-In the UI we can find all the Sprites that shape the interface of the game, the menu selection mode, the HUD from the main game, the game over sprites and the letters used for the high score.
+In the UI we can find all the Sprites that shape the interface of the game, score, high score, vitality meter, experience meter, stage and level, items you have and the number of friends you saved so far 
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Continue%26GameOver) to see the continue and game over Sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI/Menu_Select_Screen) to see the Menu selection mode sprites.
-
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/tree/master/Sprites/Sprite_Sheet/UI) to see the HUD from the game and the letters.
+[Click Here]() to see the UI Sprites and the letters.
 
 ## Stages
-
-The stages folder is divided into the stages and the backgrounds. The backgrounds are separated in different sprite sheets because we have different levels of parallax and some have little animations so it's not possible to do an entire tilemap, but we have done one simulation how will be each level.
 
   **Red Stage**
 
