@@ -56,15 +56,15 @@ The stages folder is divided into the stages and the backgrounds. The background
 
   **Red Stage**
 
-[Click here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage1_Tilemap.png) to see Red Stage Tilemap.
+[Click here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/TileSheets/tilesheet.png) to see Red Stage Tilemap.
 
   **Blue Stage**
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage2_tilemap.png) to see Blue Stage Tilemap.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/TileSheets/tilesheet_blue.png) to see Blue Stage Tilemap.
 
   **Green Stage**
 
-[Click Here](https://github.com/RedPillStudios/Last-Resort-Project/blob/master/Sprites/Sprite_Sheet/TileMap_PreviewBackgrounds/Stage3_Tilemap.png) to see Green Stage Tilemap.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/TileSheets/tilesheet_green.png) to see Green Stage Tilemap.
 
 ***
 
