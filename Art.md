@@ -10,9 +10,9 @@ It can be guessed that it might be inspired, apart from other games, in a social
 
 The next images are two covers for the Neo-Geo CD console. One of them is japanese and the other one should be the cover for the USA and Europe versions. In both we can see how should be in the reality a ship as the one in the game.
 
-![](https://github.com/RedPillStudios/Last-Resort-Project/blob/gh-pages/Wiki%20Files/Screenshots/Caratula%202.png)
+![](https://images.generation-msx.nl/cover/cbf7b927.jpg)
 
-*Neo Geo AES cover *
+*The Goonies msx cover*
 
 ## Game Manual
 
