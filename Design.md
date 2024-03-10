@@ -45,7 +45,7 @@ TThe game consists of 5 levels with some stages each level, Vitality (hereinafte
 
 There are prisons and blinking keys all over the stage, and if you get the key and open the prison, you can rescue your friends. There are seven friends hidden in each stage, and when you rescue them all, a door carved with a skull mark ![](https://github.com/Vixtorbir/TheGoonies/blob/master/ScreenShoots/puerta_colores.png)that normally does not open will open, and if you pass through the door, you will clear the stage.
 
-![](https://cdn.mobygames.com/screenshots/16575954-the-goonies-msx-bigger-skulls-releasing-smaller-skulls-thats-wei.png)
+![](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/ScreenShoots/Puerta_Colores_Stage.png)
 
 # Controls
 We use the arrow keys to move and jump, and the space to punch enemies, the keys and objects are automatically used
