@@ -26,6 +26,12 @@ Here we can find all the sprites of the player and enemies, we can find this kin
 
 [Click Here]() to see the player and enemies sprites.
 
+## Objects
+
+Here we can find all the sprites of objects, we can find this kind of enemies in almost any stage.
+
+[Click Here]() to see the objects sprites.
+
 ## UI
 
 In the UI we can find all the Sprites that shape the interface of the game, score, high score, vitality meter, experience meter, stage and level, items you have and the number of friends you saved so far 
