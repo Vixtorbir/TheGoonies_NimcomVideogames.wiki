@@ -13,6 +13,7 @@ The next image is the covers for the MSX console. As we can see the orginal cove
 ## Game Manual
 
 We find the original [game manual](https://archive.org/details/GooniesThe1986EURC734/page/n1/mode/2up) of the game and it was translated to some languages such as: English, French, Deutsch, Spanish and Italian.
+
 ![](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/blob/master/ScreenShoots/Game%20Manual.png)
 
 ***
