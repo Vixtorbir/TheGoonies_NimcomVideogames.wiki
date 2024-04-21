@@ -30,17 +30,17 @@ Here we can find all the sprites of the player and enemies. We can encounter thi
 
 Here we can find all the sprites of objects. We can encounter this kind of objects in almost any stage.
 
-[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Objects) to see the object sprites.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/images) to see the object sprites.
 
 ## UI
 
 In the UI, we can find all the sprites that shape the interface of the game, including score, high score, vitality meter, experience meter, stage and level indicators, items you have, and the number of friends you saved so far.
 
-[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/UI) to see the UI sprites and the letters.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/images) to see the UI sprites and the letters.
 
 ## Stages
 
-[Click here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Stages) to see all the stage sprites.
+[Click here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/images) to see all the stage sprites.
 
   **Red Stage**
 
