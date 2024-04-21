@@ -24,7 +24,7 @@ We found the original [game manual](https://archive.org/details/GooniesThe1986EU
 
 Here we can find all the sprites of the player and enemies. We can encounter this kind of enemies in almost any stage.
 
-[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/Sprites%20Goonies/Player%20and%20Enemies) to see the player and enemies sprites.
+[Click Here](https://github.com/Vixtorbir/TheGoonies_NimcomVideogames/tree/master/images) to see the player and enemies sprites.
 
 ## Objects
 
